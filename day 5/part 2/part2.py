@@ -46,7 +46,4 @@ with open('./input.txt','r') as f:
 
         visitedSet.append(unvisitedSet.pop(0))
 
-    sum = 0
-    for value in startingSet:
-        sum += value
-    print(f"Sum: {sum}")
+    print(sum(startingSet))
